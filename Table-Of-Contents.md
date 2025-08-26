@@ -24,4 +24,4 @@
 ## Development
 
 - [Supported Versions](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Supported-Versions)
-- Translation Info
+- [Translation Info](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Translation-Info)
