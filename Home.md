@@ -2,4 +2,4 @@
 
 # 🚨 Evacuate! — Minecraft Mod
 
-**Evacuate!** is a Minecraft mod that adds themed decorations inspired by emergency evacuation systems and scenarios. Perfect for building high-alert environments, disaster drills, or just spicing up your world with alarms and signs!
+**Evacuate!** is a Minecraft mod that adds themed decorations inspired by emergency evacuation systems and standards. Perfect for building high-alert environments, disaster drills, or just spicing up your world with alarms and signs!
