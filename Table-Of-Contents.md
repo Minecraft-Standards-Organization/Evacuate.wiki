@@ -1,8 +1,8 @@
 ## Basics
 
-- Home
-- Frequently Asked Questions
-- Changelogs
+- [Home](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki)
+- [Frequently Asked Questions](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Frequently-Asked-Questions)
+- [Changelogs](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Changelogs)
 
 ## Signs
 
