@@ -4,4 +4,4 @@
 
 [FAQ](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Frequently-Asked-Questions)
 
-Changelogs
+[Changelogs](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Changelogs)
