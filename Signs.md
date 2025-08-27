@@ -1,1 +1,1 @@
-# WIP
+Signs are used to mark dangers, mandatory actions, equipment, and safe contiditons. All signs are high resolution and glow in dark. There are currently 12 signs. For crafting recipes, visit sign crafting recipes page.
