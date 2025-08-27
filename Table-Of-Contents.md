@@ -7,7 +7,7 @@
 ## Signs
 
 - [Signs](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Signs)
-- Signs List
+- [Signs List](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Signs-List)
 - [Signs Crafting](https://github.com/Minecraft-Standards-Organization/Evacuate/wiki/Signs-Crafting)
 
 ## Doors
