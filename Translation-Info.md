@@ -2,12 +2,8 @@
 
 - English (default language)
 - Spanish (provided by me, not fully translated)
-
-
-
 - Turkish (provided by me, not fully translated)
-
-- French  (provided by Younicorn from crowdin, not fully translated)
+- Russian (provided by Fugach)
 
 
 Help by providing more translations
