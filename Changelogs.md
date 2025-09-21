@@ -1,3 +1,5 @@
+**Date Format Is DD.MM.YYYY**
+
 You can find changelogs for versions above 1.4.0 here. For 1.4.0 and older versions check Curseforge or Modrinth page. This page will get longer when every version is released so we recommend you that search for the version you are looking by pressing Ctrl+F which opens a search bar in most browsers (Command+F in MacOS).
 
 
