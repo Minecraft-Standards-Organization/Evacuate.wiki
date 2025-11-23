@@ -27,4 +27,22 @@ There are 12 signs currently in the mod. For more info about signs visit signs p
 - F019
 - NF ISO 7010 - F004
 
+### E Class
+- E001
+- E002
+- E003
+- E004
+- E007
+- E008
+
+## IMO
+- Fire Blanket
+- Fire Emergency Radio
+- Fire Plan
+- Button/Switch For Fire
+- Manually Operated Fire Call Point
+- Safety Plan
+- Fire And Safety Plan
+- Muster List
+
 **MORE COMING SOON**
