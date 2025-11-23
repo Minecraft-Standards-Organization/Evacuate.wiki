@@ -13,10 +13,32 @@
 
 **Additions**
 - Added crafting recipe for crash bar.
-- Added F011-19 signs.
-- Added NF ISO 7010 - F004 sign.
+- Added signs from F class:
+  - F011
+  - F012
+  - F013
+  - F014
+  - F015
+  - F018
+  - F019
+  - NF ISO 7010 F004
 - Added crafting recipes for emergency exit doors.
-- Added some signs from E class.
+- Added signs from E class:
+  - E001
+  - E002
+  - E003
+  - E004
+  - E007
+  - E008
+- Added IMO Signs:
+  - Fire Blanket
+  - Fire Emergency Radio
+  - Fire Plan
+  - Button/Switch For Fire
+  - Manually Operated Fire Call Point
+  - Safety Plan
+  - Fire And Safety Plan
+  - Muster List
 
 **Bug Fixes**
 - Fixed having two same recipes for F010 and F009 being uncraftable.
