@@ -12,8 +12,8 @@
 
 ## Doors
 
-- Doors List
-- DOOR CRAFTING RECIPES CURRENTLY NOT AVAILABLE
+- [Doors List]()
+- [Door Crafting Recipes]()
 
 ## Fire Extinguishers
 
