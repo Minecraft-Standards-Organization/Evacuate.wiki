@@ -1,3 +1,4 @@
+# WE ARE ENCOUNTERING AN ISSUE ABOUT TRANSLATIONS. OUR FIRST GOAL IS TO ADD NEW SIGNS SO THIS ISSUE WILL BE FIXED LATER.
 ## Currently Included Translations
 
 - English (default language)
