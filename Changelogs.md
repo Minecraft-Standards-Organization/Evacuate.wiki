@@ -9,7 +9,7 @@
 
 # 1.6.0
 
-**Released for 1.20.1 Neo/Forge on 23.11.2025. released for 1.21.1 Neoforge on 7.12.2025.**
+**Released for 1.20.1 Neo/Forge on 23.11.2025. Released for 1.21.1 Neoforge on 7.12.2025.**
 
 **Additions**
 - Added crafting recipe for crash bar.
