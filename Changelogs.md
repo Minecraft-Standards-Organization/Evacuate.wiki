@@ -1,5 +1,5 @@
 > [!CAUTION]
-> **Date Format Is DD.MM.YYYY**
+> **Date Format Is DD/MM/YYYY**
 
 > [!IMPORTANT]
 > You can find changelogs for versions above 1.4.0 here. For 1.4.0 and older versions check Curseforge or Modrinth page.
@@ -9,7 +9,7 @@
 
 # 1.6.0
 
-**Released for 1.20.1 Neo/Forge on 23.11.2025. Released for 1.21.1 Neoforge on 7.12.2025.**
+**Released for 1.20.1 Neo/Forge on 23/11/2025. Released for 1.21.1 Neoforge on 7/12/2025.**
 
 **Additions**
 - Added crafting recipe for crash bar.
@@ -45,7 +45,7 @@
 
 # 1.5.0
 
-**Released for 1.20.1 Neo/Forge & 1.21.1 Neoforge on 21.09.2025.**
+**Released for 1.20.1 Neo/Forge & 1.21.1 Neoforge on 21/09/2025.**
 
 **Additions**
 - Added Russian Translation. (ru_ru) Thanks to Fugach
