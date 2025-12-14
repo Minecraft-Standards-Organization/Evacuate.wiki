@@ -1,5 +1,5 @@
 > [!CAUTION]
-> **Date Format Is dd.mm.yyyy**
+> **Date Format Is DD.MM.YYYY**
 
 > [!IMPORTANT]
 > You can find changelogs for versions above 1.4.0 here. For 1.4.0 and older versions check Curseforge or Modrinth page.
