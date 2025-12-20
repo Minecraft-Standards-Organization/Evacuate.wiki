@@ -1,4 +1,4 @@
-There are 12 signs currently in the mod. For more info about signs visit signs page.
+There are 34 signs currently in the mod. For more info about signs visit signs page.
 
 # LIST OF SIGNS
 
