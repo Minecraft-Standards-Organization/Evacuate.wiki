@@ -10,8 +10,7 @@
 # 1.7.0
 **Released for 1.20.1 Neo/Forge on -. Released for 1.21.1 Neoforge on -.**
 
-**Additions**
-COMING SOON
+**COMING SOON**
 
 # 1.6.0
 
