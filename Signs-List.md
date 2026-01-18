@@ -26,6 +26,9 @@ There are 34 signs currently in the mod. For more info about signs visit signs p
 - F018
 - F019
 - NF ISO 7010 - F004
+- NEN 3011 – Fire Hose With Loose Nozzle
+- NEN 3011 – Hydrant With [Storz](https://en.wikipedia.org/wiki/Storz)
+- NEN 3011 – Underground Fire Hydrant
 
 ### E Class
 - E001
@@ -34,6 +37,7 @@ There are 34 signs currently in the mod. For more info about signs visit signs p
 - E004
 - E007
 - E008
+- NEN 3011 – Collection Of Emergency Response Resources
 
 ## IMO
 - Fire Blanket
