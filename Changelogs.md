@@ -10,7 +10,18 @@
 # 1.7.0
 **Released for 1.20.1 Neo/Forge on -. Released for 1.21.1 Neoforge on -.**
 
-**COMING SOON**
+**Additions**
+- Added signs from E class:
+ - E009
+- Added signs from NEN 3011 standard:
+ - NEN 3011 – Fire hose with loose nozzle
+ - NEN 3011 – Hydrant with [Storz](https://en.wikipedia.org/wiki/Storz)
+ - NEN 3011 – Underground fire hydrant
+ - NEN 3011 – Collection of emergency response resources
+- Added decorational block Dry Powder Fire Extinguisher **(EXPERIMENTAL)**
+
+**Changes**
+- Signs are now placeable on ceiling and floor.
 
 # 1.6.0
 
