@@ -1,4 +1,4 @@
-There are 38 signs currently in the mod. For more info about signs visit signs page.
+There are 39 signs currently in the mod. For more info about signs visit signs page.
 
 # LIST OF SIGNS
 
@@ -48,5 +48,6 @@ There are 38 signs currently in the mod. For more info about signs visit signs p
 - Safety Plan
 - Fire And Safety Plan
 - Muster List
+- Water Fire Hose And Nozzle
 
 **MORE COMING SOON**
