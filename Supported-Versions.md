@@ -20,7 +20,7 @@
 - 1.20.1 Neo/Forge-✅(Main Version)
 - 1.21.1 Neoforge-✅
 - 1.20.1 Fabric-❌ **FABRIC SUPPORT NOT PLANNED**
-- 1.21.8 Neoforge-🗒️
+- 1.21.8 Neoforge-❌ **Plan To Port Cancelled**
 
 
 # 1.20.1 - Neo/Forge-✅ 🟩
@@ -37,9 +37,9 @@
 - Critical Bug Fixes-✅
 - Translations-✅
 
-# 1.21.8 - Neoforge-🗒️ 🔲
+# 1.21.8 - Neoforge-❌🟥
 
-- New Features-🗒️
-- Bug Fixes-🗒️
-- Critical Bug Fixes-🗒️
-- Translations-🗒️
+- New Features-❌
+- Bug Fixes-❌
+- Critical Bug Fixes-❌
+- Translations-❌
