@@ -12,12 +12,12 @@
 
 **Additions**
 - Added signs from E class:
- - E009
+  - E009
 - Added signs from NEN 3011 standard:
- - NEN 3011 – Fire hose with loose nozzle
- - NEN 3011 – Hydrant with [Storz](https://en.wikipedia.org/wiki/Storz)
- - NEN 3011 – Underground fire hydrant
- - NEN 3011 – Collection of emergency response resources
+  - NEN 3011 – Fire hose with loose nozzle
+  - NEN 3011 – Hydrant with [Storz](https://en.wikipedia.org/wiki/Storz)
+  - NEN 3011 – Underground fire hydrant
+  - NEN 3011 – Collection of emergency response resources
 - Added decorational block Dry Powder Fire Extinguisher **(EXPERIMENTAL)**
 
 **Changes**
