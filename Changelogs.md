@@ -7,6 +7,12 @@
 > [!TIP]
 >  This page will get longer when every version is released so we recommend you that search for the version you are looking by pressing Ctrl+F which opens a search bar in most browsers (Command+F in MacOS).
 
+# 1.7.0
+**Released for 1.20.1 Neo/Forge on -. Released for 1.21.1 Neoforge on -.**
+
+**Additions**
+COMING SOON
+
 # 1.6.0
 
 **Released for 1.20.1 Neo/Forge on 23/11/2025. Released for 1.21.1 Neoforge on 7/12/2025.**
