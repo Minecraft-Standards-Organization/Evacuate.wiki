@@ -1,1 +1,1 @@
-Signs are used to mark dangers, mandatory actions, equipment, and safe contiditons. All signs are high resolution and glow in dark. There are currently 38 signs. For crafting recipes, visit sign crafting recipes page.
+Signs are used to mark dangers, mandatory actions, equipment, and safe contiditons. All signs are high resolution and glow in dark. There are currently 39 signs. For crafting recipes, visit sign crafting recipes page.
