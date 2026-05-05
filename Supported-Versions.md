@@ -1,6 +1,8 @@
 <img width="190" height="190" alt="avaible_for_forge" src="https://github.com/user-attachments/assets/b95af092-c7a7-4bd0-96af-8fef9649c9d3" />    
 <img width="190" height="190" alt="avaible_for_neoforge" src="https://github.com/user-attachments/assets/7674d3fa-5c21-4f34-b710-1b30d7ec52e0" />
 
+![Wont support fabric](https://raw.githubusercontent.com/intergrav/devins-badges/refs/heads/v3/assets/cozy/unsupported/fabric_64h.png)
+
 
 - ✅-Fully Supported
 - ⚠️-Partially Supported
