@@ -8,7 +8,7 @@
 >  This page will get longer when every version is released so we recommend you that search for the version you are looking by pressing Ctrl+F which opens a search bar in most browsers (Command+F in MacOS).
 
 # 1.7.0
-**Released for 1.20.1 Neo/Forge on 18/01/2026. Released for 1.21.1 Neoforge on -.**
+**Released for 1.20.1 Neo/Forge on 18/01/2026. Released for 1.21.1 Neoforge on 18/01/2026.**
 
 **Additions**
 - Added signs from E class:
