@@ -13,10 +13,10 @@
 
 **Additions**
 - Added signs from E class:
- - E010
- - E010 Crescent
- - E011
- - E011 Crescent
+  - E010
+  - E010 Crescent
+  - E011
+  - E011 Crescent
 
 **News**
 - May be available for Fabric soon. No guarantee.
