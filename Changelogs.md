@@ -18,6 +18,9 @@
   - E011
   - E011 Crescent
 
+**Removed**
+- Popup that appears each time the player joins a world.
+
 **News**
 - May be available for Fabric soon. No guarantee.
 - Fighting against unauthorised redistributors, and mirror mod rating sites. Working against Moddex.gg
