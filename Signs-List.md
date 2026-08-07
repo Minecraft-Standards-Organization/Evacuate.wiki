@@ -1,4 +1,4 @@
-There are 39 signs currently in the mod. For more info about signs visit signs page.
+There are 43 signs currently in the mod excluding their crescent variants. For more info about signs visit signs page.
 
 # LIST OF SIGNS
 
@@ -37,6 +37,9 @@ There are 39 signs currently in the mod. For more info about signs visit signs p
 - E004
 - E007
 - E008
+- E009
+- E010
+- E011
 - NEN 3011 – Collection Of Emergency Response Resources
 
 ## IMO
