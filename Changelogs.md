@@ -7,6 +7,22 @@
 > [!TIP]
 >  This page will get longer when every version is released so we recommend you that search for the version you are looking by pressing Ctrl+F which opens a search bar in most browsers (Command+F in MacOS).
 
+
+# 1.8.0
+**Released for 1.20.1 Neo/Forge on 07/08/2026. Released for 1.21.1 Neoforge on 07/08/2026.**
+
+**Additions**
+- Added signs from E class:
+ - E010
+ - E010 Crescent
+ - E011
+ - E011 Crescent
+
+**News**
+- May be available for Fabric soon. No guarantee.
+- Fighting against unauthorised redistributors, and mirror mod rating sites. Working against Moddex.gg
+
+
 # 1.7.0
 **Released for 1.20.1 Neo/Forge on 18/01/2026. Released for 1.21.1 Neoforge on 18/01/2026.**
 
