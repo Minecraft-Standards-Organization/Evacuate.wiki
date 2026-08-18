@@ -7,7 +7,17 @@
 > [!TIP]
 >  This page will get longer when every version is released so we recommend you that search for the version you are looking by pressing Ctrl+F which opens a search bar in most browsers (Command+F in MacOS).
 
+# 1.8.1
+**Released for 1.20.1 Neo/forge on 18/08/2026. Will not be released for Neoforge.**
 
+**Additions**
+- Added new sign type: Safety Posters
+
+**Bug Fixes**
+- Fixed wrong version number displayed bug.
+
+**News**
+- Fabric Port Cancelled
 # 1.8.0
 **Released for 1.20.1 Neo/Forge on 07/08/2026. Released for 1.21.1 Neoforge on 07/08/2026.**
 
